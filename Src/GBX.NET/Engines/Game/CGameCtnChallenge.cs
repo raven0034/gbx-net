@@ -343,6 +343,7 @@ public partial class CGameCtnChallenge :
             lock (ZoneGenealogyDataLock)
             {
                 zoneGenealogy = value;
+                ZoneGenealogyData = null;
             }
         }
     }
